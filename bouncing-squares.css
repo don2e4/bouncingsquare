@@ -1,0 +1,10 @@
+/* Bouncing squares. Use: <div class="stage"><i></i><i></i><i></i></div> */
+.stage { position: relative; height: 200px; background: #111; overflow: hidden; }
+.stage i {
+  position: absolute; bottom: 0; width: 40px; height: 40px;
+  animation: bounce 1s cubic-bezier(.5, 0, .5, 1) infinite alternate;
+}
+.stage i:nth-child(1) { left: 20%; background: #e63946; }
+.stage i:nth-child(2) { left: 45%; background: #2a9d8f; animation-delay: -.33s; }
+.stage i:nth-child(3) { left: 70%; background: #e9c46a; animation-delay: -.66s; }
+@keyframes bounce { from { transform: translateY(0); } to { transform: translateY(-160px); } }
