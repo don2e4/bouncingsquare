@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Three bouncing squares">
+  <!-- Same CSS as bouncing-squares.css, inlined: GitHub renders SVG but blocks external stylesheets -->
+  <style>
+    rect.sq { animation: bounce 1s cubic-bezier(.5, 0, .5, 1) infinite alternate; }
+    .sq.b { animation-delay: -.33s; }
+    .sq.c { animation-delay: -.66s; }
+    @keyframes bounce { from { transform: translateY(0); } to { transform: translateY(-160px); } }
+  </style>
+  <rect width="400" height="200" fill="#111"/>
+  <rect class="sq a" x="80"  y="160" width="40" height="40" fill="#e63946"/>
+  <rect class="sq b" x="180" y="160" width="40" height="40" fill="#2a9d8f"/>
+  <rect class="sq c" x="280" y="160" width="40" height="40" fill="#e9c46a"/>
+</svg>
