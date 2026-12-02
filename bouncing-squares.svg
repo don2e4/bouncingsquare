@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Three bouncing squares">
-  <!-- Same CSS as bouncing-squares.css, inlined: GitHub renders SVG but blocks external stylesheets -->
+  <!-- Same animation as bouncing-squares.css, inlined: GitHub renders SVG but blocks external stylesheets -->
   <style>
     rect.sq { animation: bounce 1s cubic-bezier(.5, 0, .5, 1) infinite alternate; }
     .sq.b { animation-delay: -.33s; }
